@@ -8,7 +8,7 @@ MONITOR 110 is a high-performance financial intelligence terminal engineered for
 
 ## EXECUTIVE VISUAL OVERVIEW
 
-![Landing Page](./javascript-frontend/public/1.png)
+![Landing Page](./nextjs-frontend/public/1.png)
 
 ---
 
@@ -17,7 +17,7 @@ MONITOR 110 is a high-performance financial intelligence terminal engineered for
 ### 1. HIGH-FIDELITY SENTIMENT TERMINAL
 The main dashboard utilizes a custom-engineered visual layer to represent market volatility. By integrating Lottie-driven liquid animations and Framer Motion state transitions, the UI physically reacts to market shifts in real-time.
 
-![Main Dashboard](./javascript-frontend/public/2.png)
+![Main Dashboard](./nextjs-frontend/public/2.png)
 
 ### 2. TEMPORAL SENTIMENT ANALYSIS
 The engine splits market intelligence into distinct temporal layers, allowing for precise identification of accumulation and distribution phases.
@@ -26,19 +26,19 @@ The engine splits market intelligence into distinct temporal layers, allowing fo
 * **BEARISH SENTIMENT LAYER:** Identifies distribution patterns and selling pressure using high-contrast visual cues for rapid decision-making.
 
 <div align="center">
-  <img src="./javascript-frontend/public/3.png" width="48%" alt="Bullish Analysis" />
-  <img src="./javascript-frontend/public/4.png" width="48%" alt="Bearish Analysis" />
+  <img src="./nextjs-frontend/public/3.png" width="48%" alt="Bullish Analysis" />
+  <img src="./nextjs-frontend/public/4.png" width="48%" alt="Bearish Analysis" />
 </div>
 
 ### 3. INTERRUPTIBLE VOICE INTELLIGENCE
 A fully functional, turn-based financial assistant designed for hands-free operation. The system features low-latency, interruptible voice chat, allowing users to query complex financial data and receive spatial analysis without manual input.
 
-![Voice Chat Interface](./javascript-frontend/public/5.png)
+![Voice Chat Interface](./nextjs-frontend/public/5.png)
 
 ### 4. AUTOMATED TELEGRAM SURVEILLANCE
 A robust alert system that monitors watchlisted ETFs and precious metals. The system triggers instant notifications for significant price movements, ensuring zero-latency awareness of market crashes or breakouts.
 
-![Telegram Alerts](./javascript-frontend/public/6.jpeg)
+![Telegram Alerts](./nextjs-frontend/public/6.jpeg)
 
 ---
 
@@ -46,7 +46,7 @@ A robust alert system that monitors watchlisted ETFs and precious metals. The sy
 
 ### REPOSITORY STRUCTURE
 
-* **/javascript-frontend:** A Next.js 14 application leveraging "use client" for high-performance state management and ultra-smooth UI transitions.
+* **/nextjs-frontend:** A Next.js 14 application leveraging "use client" for high-performance state management and ultra-smooth UI transitions.
 * **/PythonBackend:** A dedicated Python engine handling real-time data processing, requirements management, and temporal logic.
 
 ---
@@ -76,6 +76,6 @@ check them out !!
 
 ### FRONTEND DEPLOYMENT
 ```bash
-cd javascript-frontend
+cd nextjs-frontend
 npm install
 npm run dev
